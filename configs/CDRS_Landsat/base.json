@@ -1,0 +1,15 @@
+{
+    "t_patch_size": 128,
+    "valid_mode": "test",
+    "v_patch_size": -1,
+    "edge_decay": 0.1,
+    "weight_decay": 0.01,
+    "data_augment": true,
+    "cache_memory": false,
+    "num_iter": 1792,
+    "epochs":800,
+    "warmup_epochs":0,
+    "const_epochs":0,
+    "frozen_epochs":0,
+    "eval_freq": 10
+}
